@@ -5,6 +5,6 @@ This wiki archives information for building, developing, installing, running, an
 ### Sections:
 * [Installation](/PilotGuy772/wikidb/wiki/Installation)
 * [Configuration](/PilotGuy772/wikidb/wiki/Configuration)
-* [Contributing](/PilotGuy772/wikidb/wiki/Configuration)
+* [Contributing](/PilotGuy772/wikidb/wiki/Contributing)
 
 This will be expanded further as development continues.
