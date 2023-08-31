@@ -6,5 +6,6 @@ This wiki archives information for building, developing, installing, running, an
 * [Installation](/PilotGuy772/wikidb/wiki/Installation)
 * [Configuration](/PilotGuy772/wikidb/wiki/Configuration)
 * [Contributing](/PilotGuy772/wikidb/wiki/Contributing)
+* [Roadmap](/PilotGuy772/wikidb/wiki/Roadmap)
 
 This will be expanded further as development continues.
